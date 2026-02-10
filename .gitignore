@@ -1,0 +1,22 @@
+# ===== FRONTEND =====
+node_modules/
+dist/
+build/
+
+# ===== BACKEND =====
+target/
+*.class
+*.log
+
+# ===== ENV & SECRETS =====
+.env
+application.properties
+
+# ===== IDE FILES =====
+.vscode/
+.idea/
+*.iml
+
+# ===== OS FILES =====
+.DS_Store
+Thumbs.db
